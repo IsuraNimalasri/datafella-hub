@@ -1,6 +1,6 @@
 # datafella-hub
 
-Public engineering hub documenting my **Proxmox + Kubernetes + MLOps / LLMOps home lab architecture**, zero-secret CI/CD patterns, and hands-on **CKA / CKS** infrastructure learnings.
+Home Lab engineering hub documenting my **Proxmox + Kubernetes + MLOps / LLMOps home lab architecture**, zero-secret CI/CD patterns, and hands-on **CKA / CKS** infrastructure learnings.
 
 > **Public-Safety Note:** All network addresses, host endpoints, and credentials in this repository are intentionally abstracted. Zero public IPs, internal host IPs, or secrets are stored here.
 
