@@ -12,8 +12,10 @@ flowchart TB
     INFRA --> A1["architecture.md\n3-Node Proxmox + K8s v1.35 + Overlay"]
     INFRA --> A2["ci-cd-and-security.md\nVault OIDC + Terraform + Ansible + NetPol"]
     INFRA --> A3["mlops-and-apps.md\nLangfuse OSS + MLflow + Ollama AI"]
-    INFRA --> A4["lessons-learned.md\nReal Debugging & CKA/CKS Notes"]
-    INFRA --> A5["architecture.html\nInteractive Animated Architecture Map"]
+    INFRA --> A4["lessons-learned.md\nHigh-Level Engineering Takeaways"]
+    INFRA --> A5["troubleshooting/\n7 CLI Incident Postmortems"]
+    INFRA --> A6["learning/\nCKA/CKS Playbook & Helm Audit"]
+    INFRA --> A7["architecture.html\nInteractive Animated Architecture Map"]
 ```
 
 ---
@@ -23,6 +25,8 @@ flowchart TB
 | Module | Path | Focus |
 |---|---|---|
 | **Home Lab Docs (Public)** | [docs/home-lab-infra/](docs/home-lab-infra/README.md) | Public-safe architecture, zero-secret CI/CD patterns, MLOps stack (Langfuse + MLflow + Ollama), lessons learned & animated HTML map |
+| **Troubleshooting Postmortems (Public)** | [docs/home-lab-infra/troubleshooting/](docs/home-lab-infra/troubleshooting/README.md) | 7 real-world CLI-first case studies: VXLAN MTU blackhole, Terraform guest-agent timeout, Longhorn `multipathd`/`PGDATA`, non-root MinIO StatefulSet deadlock, Caddy `--envfile`, MLflow v3 Huey OOM & `403`, K8s event TTL |
+| **CKA / CKS Learning Hub (Public)** | [docs/home-lab-infra/learning/](docs/home-lab-infra/learning/README.md) | Official CNCF CKA blueprint, 11-module Zero-to-Hero command playbook (incl. native `ValidatingAdmissionPolicy` delete locks), and 5-gate Helm chart security checklist |
 | **Home Lab IaC (Private Submodule)** | `infra/` | Private Git submodule linking the live Terraform, Ansible, Kustomize & GitHub Actions codebase *(authorized maintainers only — public clones skip gracefully)* |
 
 ---
