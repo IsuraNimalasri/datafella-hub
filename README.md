@@ -7,7 +7,8 @@ Public engineering hub documenting my **Proxmox + Kubernetes + MLOps / LLMOps ho
 ```mermaid
 flowchart TB
     HUB["datafella-hub (Public Knowledge & Architecture Hub)"]
-    HUB --> INFRA["docs/home-lab-infra/\nHome Lab Infrastructure Module"]
+    HUB --> INFRA["docs/home-lab-infra/\nPublic Architecture & Learnings"]
+    HUB --> SUB["infra/ (Private Git Submodule)\nLive IaC, Ansible, K8s & CI/CD\n(Authorized Access Only)"]
     INFRA --> A1["architecture.md\n3-Node Proxmox + K8s v1.35 + Overlay"]
     INFRA --> A2["ci-cd-and-security.md\nVault OIDC + Terraform + Ansible + NetPol"]
     INFRA --> A3["mlops-and-apps.md\nLangfuse OSS + MLflow + Ollama AI"]
@@ -21,7 +22,8 @@ flowchart TB
 
 | Module | Path | Focus |
 |---|---|---|
-| **Home Lab Infrastructure** | [docs/home-lab-infra/](docs/home-lab-infra/README.md) | 3-node Proxmox VE cluster, outside-K8s Vault + GitHub Runner + Caddy DNS-01 proxy, 3-node `kubeadm` Kubernetes (`v1.35`), Longhorn 2-replica storage, Langfuse OSS, MLflow OSS, and Apple Silicon Ollama AI node |
+| **Home Lab Docs (Public)** | [docs/home-lab-infra/](docs/home-lab-infra/README.md) | Public-safe architecture, zero-secret CI/CD patterns, MLOps stack (Langfuse + MLflow + Ollama), lessons learned & animated HTML map |
+| **Home Lab IaC (Private Submodule)** | `infra/` | Private Git submodule linking the live Terraform, Ansible, Kustomize & GitHub Actions codebase *(authorized maintainers only — public clones skip gracefully)* |
 
 ---
 
