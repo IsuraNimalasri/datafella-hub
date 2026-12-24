@@ -54,7 +54,9 @@ flowchart TB
 | [architecture.md](architecture.md) | 3-node Proxmox topology, VXLAN overlay network, outside-K8s platform CTs, and `kubeadm` Kubernetes stack |
 | [ci-cd-and-security.md](ci-cd-and-security.md) | Vault OIDC short-lived auth, Terraform/Ansible pipelines, least-privilege RBAC, Calico NetPols, and native Delete Locks |
 | [mlops-and-apps.md](mlops-and-apps.md) | Home-lab-tuned Langfuse OSS (v4), MLflow OSS (v3), Longhorn 2-replica PVCs, and local Ollama AI node |
-| [lessons-learned.md](lessons-learned.md) | Real debugging lessons (VXLAN MTU blackholes, StatefulSet rollouts, non-root `fsGroup`, MLflow v3 OOM & proxy headers) |
+| [lessons-learned.md](lessons-learned.md) | High-level architectural takeaways & operational patterns |
+| [troubleshooting/](troubleshooting/README.md) | **7 real-world CLI incident postmortems** (VXLAN MTU, Terraform timeout, Longhorn `multipathd`/`PGDATA`, MinIO non-root & StatefulSet deadlock, Caddy `--envfile`, MLflow v3 OOM & `403`, K8s event TTL) |
+| [learning/](learning/README.md) | **CKA → CKS Learning Hub**: 11-module Zero-to-Hero command playbook, `ValidatingAdmissionPolicy` delete locks, and 5-gate Helm security checklist |
 | [architecture.html](architecture.html) | Self-contained interactive animated HTML architecture diagram (download & open in any browser) |
 
 ---
